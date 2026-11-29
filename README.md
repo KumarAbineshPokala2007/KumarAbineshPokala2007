@@ -46,7 +46,7 @@ I enjoy learning new technologies, solving programming problems, and building pr
 - A data analysis project focused on exploring student performance.
 - Demonstrates practical data analysis skills.
   
-🔗
+🔗[view student performance analyasis project](https://github.com/KumarAbineshPokala2007/student-performance-analysis)
 
 **2. Authentication UI**
 - A simple login, registration, and success-page interface.
